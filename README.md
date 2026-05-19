@@ -5,42 +5,42 @@
 <h1 align="center">ScreenshotSNIP</h1>
 
 <p align="center">
-  Lightweight screenshot tool for Windows — capture, annotate, and save in seconds.
+  Công cụ chụp màn hình nhẹ cho Windows — chụp, chỉnh sửa và lưu trong vài giây.
 </p>
 
 ---
 
-## Features
+## Tính năng
 
-- **Rectangular capture** — drag to select any region
-- **Free-form capture** — draw any shape to capture
-- **Window capture** — click to capture a specific window
-- **Fullscreen capture** — capture the entire screen instantly
-- **Built-in editor** — crop, draw, add arrows, text, blur, and highlight
-- **Global hotkeys** — capture from anywhere without switching windows
-- **System tray** — runs quietly in the background
-- **Auto-save** — screenshots saved automatically with customizable naming
-- **Clipboard integration** — file path copied to clipboard after save
+- **Chụp vùng chọn** — kéo chuột để chọn vùng bất kỳ
+- **Chụp tự do** — vẽ hình bất kỳ để chụp
+- **Chụp cửa sổ** — click để chụp một cửa sổ cụ thể
+- **Chụp toàn màn hình** — chụp toàn bộ màn hình ngay lập tức
+- **Trình chỉnh sửa tích hợp** — cắt, vẽ, thêm mũi tên, chữ, làm mờ, tô sáng
+- **Phím tắt toàn cục** — chụp từ bất cứ đâu mà không cần chuyển cửa sổ
+- **Khay hệ thống** — chạy ngầm, không chiếm taskbar
+- **Tự động lưu** — ảnh được lưu tự động với tên tùy chỉnh
+- **Tích hợp clipboard** — đường dẫn file tự động copy vào clipboard sau khi lưu
 
-## Default Hotkeys
+## Phím tắt mặc định
 
-| Action | Hotkey |
-|--------|--------|
-| Rectangular capture | `Ctrl+Shift+S` |
-| Free-form capture | `Ctrl+Shift+F` |
-| Window capture | `Ctrl+Shift+W` |
-| Fullscreen capture | `Print Screen` |
+| Chức năng | Phím tắt |
+|-----------|----------|
+| Chụp vùng chọn | `Ctrl+Shift+S` |
+| Chụp tự do | `Ctrl+Shift+F` |
+| Chụp cửa sổ | `Ctrl+Shift+W` |
+| Chụp toàn màn hình | `Print Screen` |
 
-All hotkeys are customizable in Settings.
+Tất cả phím tắt đều có thể tùy chỉnh trong Cài đặt.
 
-## Installation
+## Cài đặt
 
-### Requirements
+### Yêu cầu
 
 - Windows 10/11
 - Python 3.10+
 
-### From source
+### Từ mã nguồn
 
 ```bash
 git clone https://github.com/tnguyenbk/ScreenshotSNIP.git
@@ -49,36 +49,36 @@ pip install PyQt5 Pillow keyboard pywin32
 python main.py
 ```
 
-### Pre-built executable
+### File thực thi có sẵn
 
-Download `ScreenshotSNIP.exe` from [Releases](https://github.com/tnguyenbk/ScreenshotSNIP/releases) and run — no installation needed.
+Tải `ScreenshotSNIP.exe` từ [Releases](https://github.com/tnguyenbk/ScreenshotSNIP/releases) và chạy — không cần cài đặt.
 
-## Usage
+## Sử dụng
 
-1. Run `main.py` or the `.exe` — the app starts in the system tray
-2. Use a hotkey or right-click the tray icon to capture
-3. Select a region, then edit or auto-save
-4. The saved file path is copied to your clipboard
+1. Chạy `main.py` hoặc file `.exe` — ứng dụng khởi động ở khay hệ thống
+2. Dùng phím tắt hoặc click chuột phải vào icon ở khay hệ thống để chụp
+3. Chọn vùng cần chụp, sau đó chỉnh sửa hoặc tự động lưu
+4. Đường dẫn file ảnh được tự động copy vào clipboard
 
-## Settings
+## Tùy chỉnh
 
-Right-click the tray icon → **Settings** to configure:
+Click chuột phải vào icon ở khay hệ thống → **Settings** để cấu hình:
 
-- Save folder and image format (PNG/JPG/BMP)
-- Filename pattern with `{date}`, `{time}`, `{counter}` tokens
-- Post-capture action: auto-save, open editor, or both
-- Custom hotkeys
-- Start with Windows
+- Thư mục lưu và định dạng ảnh (PNG/JPG/BMP)
+- Mẫu tên file với `{date}`, `{time}`, `{counter}`
+- Hành động sau khi chụp: tự động lưu, mở trình chỉnh sửa, hoặc cả hai
+- Phím tắt tùy chỉnh
+- Khởi động cùng Windows
 
-## Building
+## Build
 
 ```bash
 pip install pyinstaller
 pyinstaller --onefile --windowed --icon=assets/icon.ico --name=ScreenshotSNIP main.py
 ```
 
-The executable will be in the `dist/` folder.
+File thực thi sẽ nằm trong thư mục `dist/`.
 
-## License
+## Giấy phép
 
 MIT
